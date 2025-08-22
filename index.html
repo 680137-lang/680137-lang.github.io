@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ลิเกป่าควนขนุน</title>
+  <style>
+    body {
+      font-family: 'Prompt', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fffaf0;
+      color: #333;
+    }
+
+    header {
+      background-color: #8B4513;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #deb887;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #000;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #8B0000;
+    }
+
+    button {
+      background-color: #8B4513;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #A0522D;
+    }
+
+    footer {
+      background-color: #deb887;
+      color: #333;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ลิเกป่าควนขนุน</h1>
+    <p>ศิลปะพื้นบ้านทรงคุณค่าแห่งเมืองลุง</p>
+  </header>
+
+  <nav>
+    <a href="#about">เกี่ยวกับลิเกป่า</a>
+    <a href="#origin">ต้นกำเนิด</a>
+    <a href="#watch">วิธีการแสดง</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>เกี่ยวกับลิเกป่า</h2>
+      <p>ลิเกป่าเป็นศิลปะการแสดงพื้นบ้านของภาคใต้ ที่มีการใช้ท่าทางและบทกลอนในการเล่าเรื่องราวจากนิทานพื้นบ้านและวรรณคดี มีความโดดเด่นในด้านการแต่งกาย เสียงดนตรี และบทพูดที่สนุกสนาน</p>
+    </section>
+
+    <section id="origin">
+      <h2>ต้นกำเนิดของลิเกป่าควนขนุน</h2>
+      <p>อำเภอควนขนุน จังหวัดพัทลุง เป็นหนึ่งในพื้นที่ที่ยังคงอนุรักษ์และสืบสานลิเกป่าไว้อย่างต่อเนื่อง โดยชาวบ้านมักจัดแสดงในงานบุญ งานประเพณี และเทศกาลต่าง ๆ เพื่อแสดงถึงรากเหง้าวัฒนธรรมท้องถิ่น</p>
+    </section>
+
+    <section id="watch">
+      <h2>รูปแบบการแสดง</h2>
+      <p>ลิเกป่ามีทั้งการร้อง การรำ การพูด และการใช้เครื่องดนตรีไทยพื้นบ้าน เช่น กลอง ฉิ่ง และปี่ โดยผู้แสดงมักใส่ชุดไทยโบราณที่มีลวดลายสวยงาม</p>
+    </section>
+
+    <button onclick="showMessage()">อยากชมลิเกป่า!</button>
+    <p id="message" style="margin-top: 20px; font-weight: bold;"></p>
+  </main>
+
+  <footer>
+    <p>© 2025 ลิเกป่าควนขนุน | พัฒนาเพื่อการเรียนรู้และอนุรักษ์วัฒนธรรม</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").textContent = "ติดตามการแสดงได้ที่วัดในพื้นที่ควนขนุนทุกงานประเพณี หรือสอบถามที่อบต.";
+    }
+  </script>
+
+</body>
+</html>
